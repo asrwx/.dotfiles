@@ -1,5 +1,5 @@
 vim.api.nvim_create_autocmd("ColorScheme", {
-    pattern = "vim",
+    pattern = "elflord",
     callback = function()
         local hl_groups = {
             "Normal",
@@ -40,4 +40,4 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 --     end,
 -- })
 
-vim.cmd("colo vim")
+vim.cmd("colo elflord")

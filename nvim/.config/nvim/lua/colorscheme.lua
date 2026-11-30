@@ -14,8 +14,15 @@
 -- require("themes.nord")
 -- require("themes.rosepine")
 -- require("themes.blade")
-require("themes.builtin")
+-- require("themes.builtin")
 -- require("themes.catppuccin")
 -- require("themes.gruvbox_material")
 -- require("themes.kanagawa")
 -- require("themes.evergarden")
+
+if os.getenv("TERM") == "xterm-kitty" then
+    print(os.getenv("$TERM"))
+    require("themes.everforest")
+else
+    require("themes.rosepine")
+end
