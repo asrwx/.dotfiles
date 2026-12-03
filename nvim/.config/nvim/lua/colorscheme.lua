@@ -19,9 +19,11 @@
 -- require("themes.gruvbox_material")
 -- require("themes.kanagawa")
 -- require("themes.evergarden")
+-- require("themes.vesper")
+-- require("themes.koda")
 
 if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.gruvbox_material")
+    require("themes.koda")
 else
     require("themes.rosepine")
 end
