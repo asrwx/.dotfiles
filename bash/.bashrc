@@ -19,31 +19,7 @@ alias gdc='git add . && git commit -m "." && git push'
 alias pd='~/scripts/./pd.bash'
 alias scd='cd $(fzf --walker=dir,hidden,follow --walker-root=/home/asrwx)'
 
-git_info() {
-    local branch=$(git branch --show-current 2>/dev/null)
-    local status=$(git status -s 2>/dev/null | awk '{print $1}' | xargs)
-    if [[ -n "$branch" ]]; then
-        if [[ -n "$status" ]]; then
-            echo -e "\001\e[0m\002\001\e[34m\001\e[01m\002git:(\002\001\e[0m\002\001\e[31m\002\001\e[01m\002$branch\001\e[0m\002 \001\e[1m\002\001\e[33m\002✗\001\e[0m\002\001\e[34m\002\001\e[01m\002)\001\e[0m\002 "
-            return
-        fi
-        echo -e "\001\e[0m\002\001\e[34m\002\001\e[01m\002git:(\001\e[0m\002\001\e[31m\002\001\e[01m\002$branch\001\e[0m\002\001\e[34m\002\001\e[01m\002)\001\e[0m\002 "
-    fi
-}
-
-leader() {
-    if [[ "$?" != 0 ]]; then
-        echo -e "\001\e[31m\002➜\001\e[0m\002  "
-    else
-        echo -e "\001\e[32m\002➜\001\e[0m\002  "
-    fi
-}
-
-robbyrussell() {
-    PS1='$(leader)\[\e[1m\]\[\e[36m\]\W $(git_info)\[\e[0m\]\[\e[0m\]'
-}
-
-# robbyrussell
+PS1='[\[\e[33m\]\u@\h\[\e[0m\]: \[\e[34m\]\W\[\e[0m\]] \[\e[0m\]$ '
 
 export PATH="$PATH:~/.cargo/bin"
 export PATH="$HOME/.local/bin:$PATH"
@@ -61,4 +37,4 @@ export MANPAGER="nvim +Man!"
 # fi
 
 source /usr/share/nvm/init-nvm.sh
-eval "$(starship init bash)"
+# eval "$(starship init bash)"

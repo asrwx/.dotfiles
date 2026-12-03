@@ -1,0 +1,140 @@
+[bar.default]
+end = [ "media", "notifications", "network", "bluetooth", "volume", "brightness", "sysmon" ]
+margin_ends = 0
+radius = 0
+scale = 1.1000000089406967
+start = [ "wallhaven", "workspaces", "active_window" ]
+thickness = 30
+widget_spacing = 15
+
+[desktop_widgets]
+enabled = false
+
+[lockscreen]
+blur_intensity = 0.0
+transition = [ "crt", "diamond", "disc", "fade", "golden", "honeycomb", "melt", "pixel", "stripes", "vortex", "wipe", "zoom" ]
+
+[lockscreen_widgets]
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 954.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 256.0
+    box_width = 448.0
+    cx = 960.0
+    cy = 620.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+[nightlight]
+enabled = true
+force = true
+temperature_night = 5500
+
+[notification]
+background_opacity = 0.8499999810010195
+colorize_icons = true
+
+[plugins]
+enabled = [ "noctalia/wallhaven" ]
+
+[shell]
+avatar_path = "/home/asrwx/Pictures/Wallpapers/samurai_red.jpg"
+font_family = "JetBrainsMono Nerd Font Mono"
+settings_window_translucent = true
+umbriel_audio_provider_enabled = true
+
+    [shell.animation]
+    enabled = false
+
+    [shell.launcher]
+    auto_paste = "off"
+    show_session_button = false
+
+    [shell.panel]
+    control_center_placement = "floating"
+    control_center_position = "top_center"
+    transparency_mode = "glass"
+    wallpaper_placement = "floating"
+
+    [shell.screenshot]
+    copy_to_clipboard = false
+    pipe_command = "satty -f -"
+    pipe_to_command = true
+    region_modifier = "super"
+    save_to_file = false
+
+[theme]
+community_palette = "Oxocarbon"
+mode = "dark"
+shell_mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-monochrome"
+
+[wallpaper]
+directory = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wall.jpg"
+
+    [wallpaper.last]
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wall.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wall.jpg"
+
+[widget.active_window]
+display = "icon_only"
+
+[widget.brightness]
+show_label = false
+
+[widget.network]
+show_label = false
+
+[widget.sysmon]
+show_value = false
+visualization = "graph"
+
+[widget.volume]
+show_label = false
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
