@@ -21,7 +21,6 @@
 -- require("themes.evergarden")
 
 if os.getenv("TERM") == "xterm-kitty" then
-    print(os.getenv("$TERM"))
     require("themes.gruvbox_material")
 else
     require("themes.rosepine")

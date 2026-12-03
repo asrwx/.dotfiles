@@ -71,8 +71,13 @@ corner_radius = 0
 radius = 3
 
 # Choose the background color shown if the lock screen takes too long to appear.
-# [colors]
-# backdrop = "#000000FF"
+[colors]
+backdrop = "#000000FF"
+
+# [colors.border]
+# focused = "#7AA3FFFF"
+# unfocused = "#292933FF"
+# outer = "#1A1A1FFF"
 
 # ==============================================================================
 # Effects
