@@ -15,13 +15,43 @@ blur_intensity = 0.0
 transition = [ "crt", "diamond", "disc", "fade", "golden", "honeycomb", "melt", "pixel", "stripes", "vortex", "wipe", "zoom" ]
 
 [lockscreen_widgets]
+enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-login-box@WL-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 472.0
+    cy = 848.0
+    output = "WL-1"
+    placement_height = 1030.0
+    placement_width = 944.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
@@ -77,6 +107,7 @@ enabled = [ "noctalia/wallhaven" ]
 
 [shell]
 avatar_path = "/home/asrwx/Pictures/Wallpapers/samurai_red.jpg"
+corner_radius_scale = 0.0
 font_family = "JetBrainsMono Nerd Font Mono"
 settings_window_translucent = true
 umbriel_audio_provider_enabled = true
@@ -91,8 +122,8 @@ umbriel_audio_provider_enabled = true
     [shell.panel]
     control_center_placement = "floating"
     control_center_position = "top_center"
-    transparency_mode = "glass"
     wallpaper_placement = "floating"
+    wallpaper_position = "center"
 
     [shell.screenshot]
     copy_to_clipboard = false
@@ -106,19 +137,19 @@ community_palette = "Oxocarbon"
 mode = "dark"
 shell_mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-monochrome"
+wallpaper_scheme = "m3-content"
 
 [wallpaper]
 directory = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wall.jpg"
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/3-industrial-moon.webp"
 
     [wallpaper.last]
-    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wall.jpg"
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/3-industrial-moon.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wall.jpg"
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/3-industrial-moon.webp"
 
 [widget.active_window]
 display = "icon_only"

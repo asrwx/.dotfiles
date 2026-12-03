@@ -121,6 +121,8 @@ radius = 3
 #
 [input.keyboard]
 numlock_toggle = true
+repeat_rate = 40
+repeat_delay = 300
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
