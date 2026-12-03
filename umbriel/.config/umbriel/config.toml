@@ -11,6 +11,7 @@ files = []
 #
 [general]
 autostart = ["noctalia"]
+show_cheatsheet = false
 xwayland = true
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
 # xwayland_native_resolution = true
@@ -74,10 +75,10 @@ radius = 3
 [colors]
 backdrop = "#000000FF"
 
-# [colors.border]
-# focused = "#7AA3FFFF"
-# unfocused = "#292933FF"
-# outer = "#1A1A1FFF"
+[colors.border]
+focused = "#ebec99FF"
+unfocused = "#292933FF"
+outer = "#1A1A1FFF"
 
 # ==============================================================================
 # Effects
@@ -128,6 +129,14 @@ backdrop = "#000000FF"
 numlock_toggle = true
 repeat_rate = 40
 repeat_delay = 300
+
+[input.cursor]
+theme = "Bibata-Modern-Classic"
+size = 24
+
+[environment]
+XCURSOR_THEME = "Bibata-Modern-Classic"
+XCURSOR_SIZE = "24"
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
