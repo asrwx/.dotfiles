@@ -22,7 +22,7 @@
 
 if os.getenv("TERM") == "xterm-kitty" then
     print(os.getenv("$TERM"))
-    require("themes.everforest")
+    require("themes.gruvbox_material")
 else
     require("themes.rosepine")
 end
