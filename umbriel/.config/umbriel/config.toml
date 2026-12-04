@@ -13,6 +13,9 @@ files = []
 autostart = ["noctalia"]
 show_cheatsheet = false
 xwayland = true
+
+[animation]
+enabled = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
 # xwayland_native_resolution = true
 # Umbriel announces the X11 interface scale and cursor theme through XSETTINGS.

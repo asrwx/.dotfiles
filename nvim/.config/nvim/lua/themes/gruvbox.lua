@@ -14,6 +14,7 @@ require("gruvbox").setup({
     comments = true,
     operators = false,
     folds = false,
+    keywords = true,
   },
   strikethrough = true,
   invert_selection = false,

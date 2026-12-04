@@ -67,6 +67,7 @@ require("rose-pine").setup({
         -- VertSplit = { fg = "muted", bg = "muted" },
         -- Visual = { fg = "base", bg = "text", inherit = false },
         ["@type"] = { fg = "#cc4070" },
+        ["@type.builtin"] = { fg = "#aaaaff" },
     },
 
     before_highlight = function(group, highlight, palette)
