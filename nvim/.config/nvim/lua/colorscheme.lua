@@ -22,8 +22,8 @@
 -- require("themes.vesper")
 -- require("themes.koda")
 
-if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.koda")
-else
+-- if os.getenv("TERM") == "xterm-kitty" then
+--     require("themes.onedark")
+-- else
     require("themes.rosepine")
-end
+-- end
