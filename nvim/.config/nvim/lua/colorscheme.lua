@@ -6,7 +6,7 @@
 -- require("themes.everforest")
 -- require("themes.dracula")
 -- require("themes.ashen")
-require("themes.gruvbox")
+-- require("themes.gruvbox")
 -- require("themes.vague")
 -- require("themes.alabaster")
 -- require("themes.min")
@@ -22,8 +22,8 @@ require("themes.gruvbox")
 -- require("themes.vesper")
 -- require("themes.koda")
 
--- if os.getenv("TERM") == "xterm-kitty" then
---     require("themes.onedark")
--- else
-    -- require("themes.ashen")
--- end
+if os.getenv("TERM") == "xterm-kitty" then
+    require("themes.gruvbox")
+else
+    require("themes.rosepine")
+end

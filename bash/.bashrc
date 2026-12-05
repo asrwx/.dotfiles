@@ -20,7 +20,7 @@ alias pd='~/scripts/./pd.bash'
 alias scd='cd $(fzf --walker=dir,hidden,follow --walker-root=/home/asrwx)'
 
 # PS1='\[\e[31m\]\u@\h\[\e[0m\]: \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
-PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
+# PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
 
 export PATH="$PATH:~/.cargo/bin"
 export PATH="$HOME/.local/bin:$PATH"
@@ -38,4 +38,4 @@ export MANPAGER="nvim +Man!"
 # fi
 
 source /usr/share/nvm/init-nvm.sh
-# eval "$(starship init bash)"
+eval "$(starship init bash)"
