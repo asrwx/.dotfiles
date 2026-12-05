@@ -25,5 +25,5 @@
 if os.getenv("TERM") == "xterm-kitty" then
     require("themes.gruvbox")
 else
-    require("themes.rosepine")
+    require("themes.catppuccin")
 end
