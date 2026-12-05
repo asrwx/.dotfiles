@@ -79,7 +79,7 @@ radius = 3
 backdrop = "#000000FF"
 
 [colors.border]
-focused = "#ebec99FF"
+focused = "#FFFFFFFF"
 unfocused = "#292933FF"
 outer = "#1A1A1FFF"
 

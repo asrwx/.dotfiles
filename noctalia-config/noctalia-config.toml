@@ -1,3 +1,6 @@
+[accessibility]
+ui_scale = 1.1000000089406967
+
 [bar.default]
 end = [ "media", "notifications", "network", "bluetooth", "volume", "brightness", "sysmon" ]
 margin_ends = 0
@@ -5,7 +8,7 @@ radius = 0
 scale = 1.1000000089406967
 start = [ "wallhaven", "workspaces", "active_window" ]
 thickness = 30
-widget_spacing = 15
+widget_spacing = 20
 
 [desktop_widgets]
 enabled = false
@@ -102,13 +105,18 @@ temperature_night = 5500
 background_opacity = 0.8499999810010195
 colorize_icons = true
 
+[plugin_settings."noctalia/wallhaven"]
+browser_placement = "floating"
+browser_position = "center"
+download_dir = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wallhaven-pics"
+
 [plugins]
 enabled = [ "noctalia/wallhaven" ]
 
 [shell]
 avatar_path = "/home/asrwx/Pictures/Wallpapers/samurai_red.jpg"
 corner_radius_scale = 0.0
-font_family = "JetBrainsMono Nerd Font Mono"
+font_family = "JetBrainsMono NFM"
 settings_window_translucent = true
 umbriel_audio_provider_enabled = true
 
@@ -133,26 +141,33 @@ umbriel_audio_provider_enabled = true
     save_to_file = false
 
 [theme]
-community_palette = "Oxocarbon"
+builtin = "Noctalia"
+community_palette = "Vesper"
 mode = "dark"
+pure_black_dark = true
 shell_mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "luciole" ]
 
 [wallpaper]
 directory = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/3-industrial-moon.webp"
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wallhaven-pics/wallhaven-lm5w9r.jpg"
 
     [wallpaper.last]
-    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/3-industrial-moon.webp"
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wallhaven-pics/wallhaven-lm5w9r.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/3-industrial-moon.webp"
+    path = "/home/asrwx/dotfiles/wallpapers/Pictures/Wallpapers/wallhaven-pics/wallhaven-lm5w9r.jpg"
 
 [widget.active_window]
 display = "icon_only"
+max_length = 200
+min_length = 0
 
 [widget.brightness]
 show_label = false
@@ -169,3 +184,9 @@ show_label = false
 
 [widget.wallhaven]
 type = "noctalia/wallhaven:wallhaven"
+
+[widget.workspaces]
+active_pill_size = 2.0
+focused_color = "#919EFF"
+hide_when_empty = true
+show_glyph = false
