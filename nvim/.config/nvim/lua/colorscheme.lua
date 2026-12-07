@@ -23,7 +23,7 @@
 -- require("themes.koda")
 
 if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.gruvbox")
+    require("themes.builtin")
 else
     require("themes.catppuccin")
 end
