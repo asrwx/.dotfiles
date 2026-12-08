@@ -1,5 +1,6 @@
 -- require("themes.tokyonight")
 -- require("themes.nightfox")
+require("themes.adwaita")
 -- require("themes.monokaipro")
 -- require("themes.sonokai")
 -- require("themes.onedark")
@@ -21,9 +22,10 @@
 -- require("themes.evergarden")
 -- require("themes.vesper")
 -- require("themes.koda")
+-- require("themes.monokai")
 
-if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.builtin")
-else
-    require("themes.catppuccin")
-end
+-- if os.getenv("TERM") == "xterm-kitty" then
+    -- require("themes.builtin")
+-- else
+--     require("themes.catppuccin")
+-- end

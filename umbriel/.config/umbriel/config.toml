@@ -20,11 +20,16 @@ vrr = "fullscreen"
 
 [appearance]
 prefer_no_csd = true
-border_width = 2
+border_width = 3
 corner_radius = 0
 
 [appearance.blur]
 radius = 3
+
+# [colors.border]
+# focused = "#FFFFFFFF"
+# unfocused = "#373a41FF"
+# outer = "#000000FF"
 
 [layout]
 mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
@@ -222,8 +227,8 @@ match.is_dialog = true
 attach_to_parent = false
 
 # Give scratchpad windows their own border colors.
-[[window_rule]]
-match.is_scratchpad = true
+# [[window_rule]]
+# match.is_scratchpad = true
 # border_color_focused = "#E5C07BFF"
 # border_color_unfocused = "#5C4A2AFF"
 

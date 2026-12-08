@@ -4,7 +4,7 @@ vim.pack.add({
 
 require("min").setup({
 	flavor = "monokai", -- Available values: "gruvbox", "monokai", "kanagawa"
-	transparent = false, -- Sets all the major background values to 'none'
+	transparent = true, -- Sets all the major background values to 'none'
 	italic_comments = false, -- Italic comments
 	italic_functions = true, -- Italic functions and methods
 	contrast = "low", -- Available values: "high", "low"
