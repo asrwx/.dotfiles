@@ -50,4 +50,4 @@ require("koda").setup({
     end,
 })
 
-vim.cmd("colo koda-moss")
+vim.cmd("colo koda-dark")
