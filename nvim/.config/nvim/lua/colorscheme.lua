@@ -9,7 +9,7 @@
 -- require("themes.ashen")
 -- require("themes.gruvbox")
 -- require("themes.vague")
--- require("themes.alabaster")
+require("themes.alabaster")
 -- require("themes.min")
 -- require("themes.githubtheme")
 -- require("themes.nord")
@@ -24,9 +24,11 @@
 -- require("themes.koda")
 -- require("themes.tranquility")
 -- require("themes.monokai")
+-- require("themes.nofrils")
+-- require("themes.zenbones")
 
-if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.koda")
-else
-    require("themes.ashen")
-end
+-- if os.getenv("TERM") == "xterm-kitty" then
+    -- require("themes.alabaster")
+-- else
+--     require("themes.ashen")
+-- end
