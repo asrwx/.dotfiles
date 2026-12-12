@@ -30,5 +30,5 @@
 if os.getenv("TERM") == "xterm-kitty" then
     require("themes.adwaita")
 else
-    require("themes.adwaita")
+    require("themes.rosepine")
 end
