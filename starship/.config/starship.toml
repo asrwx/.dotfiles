@@ -13,6 +13,9 @@ discharging_symbol = "󰂃 "
 unknown_symbol = "󰂑 "
 empty_symbol = "󰂎 "
 
+[character]
+success_symbol = '[➜](bold green)'
+
 [buf]
 symbol = " "
 

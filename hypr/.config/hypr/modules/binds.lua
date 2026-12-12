@@ -3,45 +3,38 @@
 ---------------------
 local terminal    = "ghostty"
 local terminal2   = "kitty"
-local fileManager = "nautilus"
-local wallpaperManager = "waypaper"
-local bar_toggle = "~/.config/waybar/scripts/reload_waybar.sh"
+local fileManager = "luciole"
 
 ---------------------
 ---- KEYBINDINGS ----
 ---------------------
 
 local super = "SUPER" -- Sets "SUPER" key (windows key) as main modifier
+local ipc = "noctalia msg "
 
 -- Core binds
-hl.bind(super .. "+Space", hl.dsp.exec_cmd("rofi -show drun"))
-hl.bind(super .. "+S", hl.dsp.exec_cmd("~/.config/rofi/scripts/powermenu.sh"))
--- hl.bind(super .. "+comma", hl.dsp.exec_cmd("settings-toggle"))
--- hl.bind("ALT + Tab", hl.dsp.exec_cmd("window-switcher"))
-hl.bind(super .. " + SHIFT + B", hl.dsp.exec_cmd(bar_toggle))
--- hl.bind(super .. " + D", hl.dsp.exec_cmd("dock-toggle"))
-
--- Media keys
--- hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ipc .. "volume-up"))
--- hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ipc .. "volume-down"))
--- hl.bind("XF86AudioMute", hl.dsp.exec_cmd(ipc .. "volume-mute"))
--- hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd(ipc .. "brightness-up"))
--- hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ipc .. "brightness-down"))
+hl.bind(super .. "+S", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
+hl.bind(super .. " + SHIFT + B", hl.dsp.exec_cmd(ipc .. "bar-toggle"))
+hl.bind(super.. " + SHIFT + C", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
+hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ipc .. "volume-up"))
+hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ipc .. "volume-down"))
+hl.bind("XF86AudioMute", hl.dsp.exec_cmd(ipc .. "volume-mute"))
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd(ipc .. "brightness-up"))
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ipc .. "brightness-down"))
 
 hl.bind(super .. " + Return", hl.dsp.exec_cmd(terminal))
 hl.bind(super .. " + C", hl.dsp.window.kill())
 hl.bind(super .. " + F", hl.dsp.window.fullscreen())
 hl.bind(super .. " + T", hl.dsp.exec_cmd(terminal2))
-hl.bind(super .. " + SHIFT + W", hl.dsp.exec_cmd(wallpaperManager))
--- hl.bind(super .. " + N", hl.dsp.exec_cmd(reload_bar))
-hl.bind(super .. " + N", hl.dsp.exec_cmd("swaync-client -t"))
+hl.bind(super .. " + SHIFT + W", hl.dsp.exec_cmd(ipc .. "panel-toggle wallpaper"))
 hl.bind(super .. " + B", hl.dsp.exec_cmd("zen-browser --password-store=basic"))
 hl.bind(super .. " + G", hl.dsp.exec_cmd("gimp"))
--- hl.bind(super .. " + P", hl.dsp.exec_cmd("shotwell"))
 hl.bind("CTRL + ALT + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(super .. " + Q", hl.dsp.window.close())
 hl.bind(super .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(super .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(super .. " + Shift + V", hl.dsp.exec_cmd(ipc .. "panel-toggle clipboard"))
+hl.bind(super .. " + Shift + K", hl.dsp.exec_cmd(ipc .. "panel-toggle session"))
 hl.bind(super .. " + P", hl.dsp.window.pseudo())
 hl.bind(super .. " + J", hl.dsp.exec_cmd("togglesplit"))    -- dwindle only
 hl.bind(super .. " + W", hl.dsp.exec_cmd("hyprshot -m window"))

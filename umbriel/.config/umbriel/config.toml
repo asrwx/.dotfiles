@@ -21,7 +21,7 @@ vrr = "fullscreen"
 [appearance]
 prefer_no_csd = true
 border_width = 3
-corner_radius = 0
+corner_radius = 10
 
 [appearance.blur]
 radius = 3

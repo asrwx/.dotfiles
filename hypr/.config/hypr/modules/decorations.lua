@@ -5,8 +5,8 @@ hl.config({
     general = {
         -- gaps_in  = 11,
         -- gaps_out = 22,
-        -- gaps_in = 0,
-        -- gaps_out = 0,
+        gaps_in = 0,
+        gaps_out = 0,
 
         border_size = 2,
 
@@ -38,14 +38,10 @@ hl.config({
         blur = {
             enabled = false,
             size = 3,               -- Kernel size (higher = larger blur spread)
-            passes = 3,             -- Number of blur passes (3 is the sweet spot for quality vs. GPU load)
+            passes = 2,             -- Number of blur passes (3 is the sweet spot for quality vs. GPU load)
             new_optimizations = true,
-            xray = false,
-            noise = 0.0117,         -- Adds a subtle film/paper texture
-            contrast = 0.9116,
-            brightness = 0.8172,
+            xray = true,
             vibrancy = 0.1696,
-            vibrancy_darkness = 0.0,
         },
     },
 
