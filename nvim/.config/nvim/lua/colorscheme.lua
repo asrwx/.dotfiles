@@ -28,7 +28,7 @@
 -- require("themes.zenbones")
 
 if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.alabaster")
+    require("themes.adwaita")
 else
     require("themes.adwaita")
 end

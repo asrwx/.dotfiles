@@ -19,7 +19,7 @@ alias gdc='git add . && git commit -m "." && git push'
 alias pd='~/scripts/./pd.bash'
 alias scd='cd $(fzf --walker=dir,hidden,follow --walker-root=/home/asrwx)'
 
-PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\w\[\e[0m\] \[\e[0m\]$ '
+# PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\w\[\e[0m\] \[\e[0m\]$ '
 # PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
 
 export PATH="$PATH:~/.cargo/bin"
@@ -38,4 +38,4 @@ export MANPAGER="nvim +Man!"
 # fi
 
 source /usr/share/nvm/init-nvm.sh
-# eval "$(starship init bash)"
+eval "$(starship init bash)"
