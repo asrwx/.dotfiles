@@ -20,7 +20,7 @@ vrr = "fullscreen"
 
 [appearance]
 prefer_no_csd = true
-border_width = 3
+border_width = 0
 corner_radius = 0
 
 [appearance.blur]
@@ -34,6 +34,7 @@ radius = 3
 [layout]
 mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
 extent_presets = [0.333, 0.5, 0.667]
+gap = 10
 
 [layout.stacking]
 # drop_zones = false # Disable edge and corner drop zones when dragging in the stacking layout.
