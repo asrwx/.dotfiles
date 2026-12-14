@@ -1,7 +1,7 @@
 require("options")
 require("keymaps")
 require("autocmd")
-require("plugins.gitsigns")
+-- require("plugins.gitsigns")
 -- require("plugins.blink")
 -- require("plugins.indent-blankline")
 require("plugins.lush")
