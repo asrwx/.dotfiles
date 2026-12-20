@@ -16,7 +16,7 @@ require("rose-pine").setup({
 
     styles = {
         bold = false,
-        italic = false,
+        italic = true,
         transparency = true,
     },
 
@@ -66,8 +66,8 @@ require("rose-pine").setup({
         -- StatusLine = { fg = "love", bg = "love", blend = 15 },
         -- VertSplit = { fg = "muted", bg = "muted" },
         -- Visual = { fg = "base", bg = "text", inherit = false },
-        ["@type"] = { fg = "#cc4070" },
-        ["@type.builtin"] = { fg = "#aaaaff" },
+        -- ["@type"] = { fg = "#cc4070" },
+        -- ["@type.builtin"] = { fg = "#aaaaff" },
     },
 
     before_highlight = function(group, highlight, palette)

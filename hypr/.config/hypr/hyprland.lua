@@ -8,3 +8,6 @@ require("modules.misc")
 require("modules.input")
 require("modules.windowrules")
 
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()

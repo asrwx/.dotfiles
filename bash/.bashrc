@@ -17,7 +17,7 @@ alias cpp='~/scripts/./cpp.bash'
 alias bin='~/scripts/./bin.bash'
 alias gdc='git add . && git commit -m "." && git push'
 alias pd='~/scripts/./pd.bash'
-alias scd='cd $(fzf --walker=dir,hidden,follow --walker-root=/home/asrwx)'
+alias scd='cd $(fzf --style=full --layout=reverse --height=20 --walker=dir,hidden,follow --walker-root=/home/asrwx)'
 
 # PS1='\[\e[01m\]\[\e[33m\]\u - \h linux\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '
 # PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
@@ -31,6 +31,10 @@ export LC_CTYPE=en_US.UTF-8
 export PATH="$HOME/.config/emacs/bin:$PATH"
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH:$HOME/.local/share/gem/ruby/3.4.0/bin/:$PATH
 export MANPAGER="nvim +Man!"
+export HISTSIZE=50000
+export HISTFILESIZE=100000
+
+shopt -s histappend
 # export VIMRUNTIME=~/workspace/neovim/runtime
 
 # if [[ $- == *i* ]]; then

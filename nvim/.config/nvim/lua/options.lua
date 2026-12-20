@@ -17,7 +17,7 @@ vim.opt.ignorecase = true -- case insensitive search
 vim.opt.smartcase = true -- case sensitive if uppercase in string
 vim.opt.hlsearch = true -- highlight search matches
 vim.opt.incsearch = true -- show matches as you type
-vim.opt.signcolumn = "no" -- always show a sign column
+vim.opt.signcolumn = "yes" -- always show a sign column
 -- vim.opt.colorcolumn = "100" -- show a column at 100 position chars
 -- vim.api.nvim_create_autocmd("ColorScheme", {
 --     pattern = "*",
