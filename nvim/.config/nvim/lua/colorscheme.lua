@@ -30,5 +30,5 @@
 if os.getenv("TERM") == "xterm-kitty" then
     require("themes.gruvbox_material")
 else
-    require("themes.zenbones")
+    require("themes.rosepine")
 end

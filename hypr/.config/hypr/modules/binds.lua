@@ -16,6 +16,7 @@ local ipc = "noctalia msg "
 hl.bind(super .. "+S", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
 hl.bind(super .. " + SHIFT + B", hl.dsp.exec_cmd(ipc .. "bar-toggle"))
 hl.bind(super.. " + SHIFT + C", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
+hl.bind(super .. " + D", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ipc .. "volume-up"))
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ipc .. "volume-down"))
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd(ipc .. "volume-mute"))

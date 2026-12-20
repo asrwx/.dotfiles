@@ -16,7 +16,7 @@ require("rose-pine").setup({
 
     styles = {
         bold = false,
-        italic = true,
+        italic = false,
         transparency = true,
     },
 
