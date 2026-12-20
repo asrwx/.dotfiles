@@ -20,7 +20,7 @@ alias gdc='git add . && git commit -m "." && git push'
 alias cpp='~/scripts/./cpp.bash'
 alias bin='~/scripts/./bin.bash'
 alias pd='~/scripts/./pd.bash'
-alias scd='cd $(fzf --walker=dir,hidden,follow --walker-root=/home/asrwx)'
+alias scd='cd $($HOME/scripts/supercd)'
 
 ZSH_THEME="robbyrussell"
 # ZSH_THEME="kafeitu"

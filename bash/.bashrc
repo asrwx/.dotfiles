@@ -17,7 +17,7 @@ alias cpp='~/scripts/./cpp.bash'
 alias bin='~/scripts/./bin.bash'
 alias gdc='git add . && git commit -m "." && git push'
 alias pd='~/scripts/./pd.bash'
-alias scd='cd $(fzf --style=full --layout=reverse --height=20 --walker=dir,hidden,follow --walker-root=/home/asrwx)'
+alias scd='cd $($HOME/scripts/supercd)'
 
 # PS1='\[\e[01m\]\[\e[33m\]\u - \h linux\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '
 # PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
