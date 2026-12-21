@@ -3,8 +3,8 @@
 -----------------------
 hl.config({
     general = {
-        -- gaps_in  = 11,
-        -- gaps_out = 22,
+        gaps_in  = 11,
+        gaps_out = 57,
         -- gaps_in = 0,
         -- gaps_out = 0,
 
@@ -23,8 +23,8 @@ hl.config({
     },
 
     decoration = {
-        -- rounding       = 5,
-        -- rounding_power = 2,
+        rounding       = 5,
+        rounding_power = 2,
 
         active_opacity   = 1.0,
         inactive_opacity = 1.0,
@@ -36,7 +36,7 @@ hl.config({
             color        = "0xee1a1a1a",
         },
         blur = {
-            enabled = false,
+            enabled = true,
             size = 3,               -- Kernel size (higher = larger blur spread)
             passes = 2,             -- Number of blur passes (3 is the sweet spot for quality vs. GPU load)
             new_optimizations = true,

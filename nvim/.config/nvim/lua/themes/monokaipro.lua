@@ -8,13 +8,13 @@ require("monokai-pro").setup({
   devicons = true,
   styles = {
     comment = { italic = true },
-    keyword = { italic = true },
-    type = { italic = true },
-    storageclass = { italic = true },
-    structure = { italic = true },
-    parameter = { italic = true },
-    annotation = { italic = true },
-    tag_attribute = { italic = true },
+    keyword = { italic = false },
+    type = { italic = false },
+    storageclass = { italic = false },
+    structure = { italic = false },
+    parameter = { italic = false },
+    annotation = { italic = false },
+    tag_attribute = { italic = false },
   },
   filter = "pro", -- classic | octagon | pro | machine | ristretto | spectrum
   day_night = {

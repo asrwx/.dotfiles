@@ -11,7 +11,8 @@
 -- require("themes.gruvbox")
 -- require("themes.gruvbox_material")
 -- require("themes.kanagawa")
--- require("themes.koda")
+require("themes.koda")
+-- require("themes.black-metal")
 -- require("themes.min")
 -- require("themes.monokai")
 -- require("themes.monokaipro")
@@ -26,9 +27,3 @@
 -- require("themes.vague")
 -- require("themes.vesper")
 -- require("themes.zenbones")
-
-if os.getenv("TERM") == "xterm-kitty" then
-    require("themes.koda")
-else
-    require("themes.catppuccin")
-end

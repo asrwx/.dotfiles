@@ -12,6 +12,10 @@
       "rev": "bfb04bd50b69d863469b2deb9fb361cf0d945ba7",
       "src": "https://github.com/ficd0/ashen.nvim"
     },
+    "black-metal-theme-neovim": {
+      "rev": "14f15d89956a4cd9da3a40cb36982e6e1fa5a4f4",
+      "src": "https://github.com/metalelf0/black-metal-theme-neovim"
+    },
     "blade.nvim": {
       "rev": "ff757b22566496c366c1c949551d0bfa86325fac",
       "src": "https://github.com/sirzif/blade.nvim"
