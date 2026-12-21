@@ -36,7 +36,7 @@ hl.config({
             color        = "0xee1a1a1a",
         },
         blur = {
-            enabled = true,
+            enabled = false,
             size = 3,               -- Kernel size (higher = larger blur spread)
             passes = 2,             -- Number of blur passes (3 is the sweet spot for quality vs. GPU load)
             new_optimizations = true,

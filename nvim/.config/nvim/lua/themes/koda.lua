@@ -24,8 +24,8 @@ require("koda").setup({
     -- See `:help nvim_set_hl` for more valid values
     styles = {
        functions = { bold = false },
-       keywords  = { bold = false },
-       comments  = { bold = false },
+       keywords  = { bold = false, italic = true },
+       comments  = { bold = false, italic = true },
        strings   = { bold = false },
        constants = { bold = false }, -- includes numbers, booleans
     },
@@ -50,4 +50,4 @@ require("koda").setup({
     end,
 })
 
-vim.cmd("colo koda-dark")
+vim.cmd("colo koda-moss")
