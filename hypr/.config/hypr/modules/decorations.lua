@@ -3,12 +3,12 @@
 -----------------------
 hl.config({
     general = {
-        gaps_in  = 11,
-        gaps_out = 57,
-        -- gaps_in = 0,
-        -- gaps_out = 0,
+        -- gaps_in  = 11,
+        -- gaps_out = 57,
+        gaps_in = 0,
+        gaps_out = 0,
 
-        border_size = 2,
+        border_size = 3,
 
         col = {
             -- active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
