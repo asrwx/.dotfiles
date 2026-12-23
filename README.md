@@ -4,7 +4,7 @@
 
 - Fetch: fastfetch
 
-- Desktop Environments: Hyprland, Niri, Umbriel
+- Desktop Environments: Hyprland, Umbriel
 
 - Shell: bash, zsh
 

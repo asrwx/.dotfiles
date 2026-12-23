@@ -7,7 +7,6 @@
 
 alias cls='colorls'
 alias ls='ls --color=auto'
-alias e='nvim'
 alias init-vksdk='source ~/scripts/init-vksdk.sh'
 alias ll='ls -hAl'
 alias grep='grep --color=auto'
@@ -18,8 +17,9 @@ alias bin='~/scripts/./bin.bash'
 alias gdc='git add . && git commit -m "." && git push'
 alias pd='~/scripts/./pd.bash'
 alias scd='cd $($HOME/scripts/supercd)'
+alias e='nvim $(fzf --walker=file,hidden --walker-root=$PWD --style=full --layout=reverse)'
 
-PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '
+# PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '
 # PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
 
 export PATH="$PATH:~/.cargo/bin"
@@ -42,4 +42,4 @@ shopt -s histappend
 # fi
 
 source /usr/share/nvm/init-nvm.sh
-# eval "$(starship init bash)"
+eval "$(starship init bash)"

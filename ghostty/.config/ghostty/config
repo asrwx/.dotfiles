@@ -1,15 +1,15 @@
 # font-family = JetBrains Mono Nerd Font
-# font-family = BlexMono Nerd Font
+font-family = BlexMono Nerd Font
 font-size = 13
 font-style = Regular
 font-style-italic = true
 font-style-bold-italic = true
 window-padding-x = 0
 window-padding-y = 0
-theme = Adwaita Dark
-# background-opacity = 0.85
+theme = Catppuccin Mocha
+# background-opacity = 0.88
 background-blur = true
-# background = #101010
+background = #151520
 # cursor-color = #ffffff
 cursor-text = #000000
 cursor-style = block
@@ -22,7 +22,7 @@ keybind = ctrl+z=close_surface
 async-backend = epoll
 
 # font-family-italic = "VictorMono Nerd Font"
-# font-style-italic = "Italic"
+font-style-italic = "Italic"
 # font-feature = -calt
 # font-thicken = true
 # adjust-cell-height = 20%
@@ -33,5 +33,5 @@ async-backend = epoll
 # font-family = Hack
 # font-family = CaskaydiaMono Nerd Font Mono
 # font-family = Maple Mono NF
-font-family = "Iosevka NFM"
+# font-family = "Iosevka NFM"
 # font-family = Agave Nerd Font

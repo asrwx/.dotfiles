@@ -1,25 +1,5 @@
 {
   "plugins": {
-    "adwaita.nvim": {
-      "rev": "c607954f7b2cf56b24e921db0dab4749f3430a22",
-      "src": "https://github.com/Mofiqul/adwaita.nvim"
-    },
-    "alabaster.nvim": {
-      "rev": "b902c73fabefc13583bfc0c18b28950ea8f6244f",
-      "src": "https://github.com/dchinmay2/alabaster.nvim"
-    },
-    "ashen.nvim": {
-      "rev": "bfb04bd50b69d863469b2deb9fb361cf0d945ba7",
-      "src": "https://github.com/ficd0/ashen.nvim"
-    },
-    "black-metal-theme-neovim": {
-      "rev": "14f15d89956a4cd9da3a40cb36982e6e1fa5a4f4",
-      "src": "https://github.com/metalelf0/black-metal-theme-neovim"
-    },
-    "blade.nvim": {
-      "rev": "ff757b22566496c366c1c949551d0bfa86325fac",
-      "src": "https://github.com/sirzif/blade.nvim"
-    },
     "blink.cmp": {
       "rev": "78336bc89ee5365633bcf754d93df01678b5c08f",
       "src": "https://github.com/saghen/blink.cmp",
@@ -29,93 +9,29 @@
       "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
       "src": "https://github.com/catppuccin/nvim"
     },
-    "dracula.nvim": {
-      "rev": "ae752c13e95fb7c5f58da4b5123cb804ea7568ee",
-      "src": "https://github.com/Mofiqul/dracula.nvim"
-    },
-    "everforest": {
-      "rev": "85a86eb62409e3ec88713bff3d1b9d7374e112e4",
-      "src": "https://github.com/sainnhe/everforest"
-    },
     "fzf-lua": {
       "rev": "9405672f62767695d5f20db171336f7f4911ce86",
       "src": "https://www.github.com/ibhagwan/fzf-lua"
-    },
-    "github-nvim-theme": {
-      "rev": "c106c9472154d6b2c74b74565616b877ae8ed31d",
-      "src": "https://github.com/projekt0n/github-nvim-theme"
     },
     "gitsigns.nvim": {
       "rev": "fd780920613e541cbdfac41bf711583ed49f9249",
       "src": "https://www.github.com/lewis6991/gitsigns.nvim"
     },
-    "gruvbox-material.nvim": {
-      "rev": "26d6cc7bff7b083405b4902edc0a8a64f45df933",
-      "src": "https://github.com/f4z3r/gruvbox-material.nvim"
-    },
-    "gruvbox.nvim": {
-      "rev": "154eb5ff5b96d0641307113fa385eaf0d36d9796",
-      "src": "https://github.com/ellisonleao/gruvbox.nvim"
-    },
     "indent-blankline.nvim": {
       "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
-    },
-    "kanagawa.nvim": {
-      "rev": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
-      "src": "https://github.com/rebelot/kanagawa.nvim"
-    },
-    "koda.nvim": {
-      "rev": "f37326ce84a380018b9330f9ca599d6821698e0a",
-      "src": "https://github.com/oskarnurm/koda.nvim"
     },
     "lualine.nvim": {
       "rev": "221ce6b2d999187044529f49da6554a92f740a96",
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
-    "lush.nvim": {
-      "rev": "9c60ec2279d62487d942ce095e49006af28eed6e",
-      "src": "https://github.com/rktjmp/lush.nvim"
-    },
     "mason.nvim": {
       "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
       "src": "https://github.com/mason-org/mason.nvim"
     },
-    "min.nvim": {
-      "rev": "6ebcf3847b3aa42fe05b3c5c1ff33991a5af6007",
-      "src": "https://github.com/dybdeskarphet/min.nvim"
-    },
-    "monokai-pro.nvim": {
-      "rev": "a68e38b8e55d69a215d0f02598900a79c356da9d",
-      "src": "https://github.com/loctvl842/monokai-pro.nvim"
-    },
-    "monokai.nvim": {
-      "rev": "759be78d722e306e4a3aac9cc0738f1be86a1ab8",
-      "src": "https://github.com/tanvirtin/monokai.nvim"
-    },
-    "neovim": {
-      "rev": "ff483051a47e27d84bdef47703538df1ed9f4a47",
-      "src": "https://github.com/rose-pine/neovim"
-    },
     "netrw.nvim": {
       "rev": "3f643df59951d9adc4cf348cefe435fcdb5a3671",
       "src": "https://github.com/prichrd/netrw.nvim"
-    },
-    "nightfox.nvim": {
-      "rev": "4dacd3f0185a2227bdf3b6c0975a8f0bf87cac9a",
-      "src": "https://github.com/EdenEast/nightfox.nvim"
-    },
-    "nofrils": {
-      "rev": "bad6e490846e098866136ef20fff31e99f428bb9",
-      "src": "https://github.com/robertmeta/nofrils"
-    },
-    "nord.nvim": {
-      "rev": "80c1e5321505aeb22b7a9f23eb82f1e193c12470",
-      "src": "https://github.com/shaunsingh/nord.nvim"
-    },
-    "nvim": {
-      "rev": "c8e5e7e67a36694e5d917b7065b26b59b8cb489f",
-      "src": "https://github.com/evergardentheme/nvim"
     },
     "nvim-lspconfig": {
       "rev": "45a3a444b710511c39abca3b60bb6e23a21e3de5",
@@ -129,37 +45,9 @@
       "rev": "ec309a0eaff6ea967e58c275996155ab5c16938d",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
-    "onedark.nvim": {
-      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
-      "src": "https://github.com/navarasu/onedark.nvim"
-    },
     "render-markdown.nvim": {
       "rev": "8e8795368391036643b622875a6da6a51bcd33f4",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
-    },
-    "sonokai": {
-      "rev": "b023c5280b16fe2366f5e779d8d2756b3e5ee9c3",
-      "src": "https://github.com/sainnhe/sonokai"
-    },
-    "tokyonight.nvim": {
-      "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
-      "src": "https://github.com/folke/tokyonight.nvim"
-    },
-    "tranquility.nvim": {
-      "rev": "e53e779ab3454101cc996f1f9f5b4985823f7140",
-      "src": "https://github.com/jqno/tranquility.nvim"
-    },
-    "vague.nvim": {
-      "rev": "73f8aaa866bf3d14dd0b0ab9e48c11794c1cb7ab",
-      "src": "https://github.com/vague-theme/vague.nvim"
-    },
-    "vesper.nvim": {
-      "rev": "1717b1ad657c94bec3fc2bdebb0c55452d9fe46d",
-      "src": "https://github.com/datsfilipe/vesper.nvim"
-    },
-    "zenbones.nvim": {
-      "rev": "8304d8df9b823ff11e103afa62f38c39f534abe6",
-      "src": "https://github.com/zenbones-theme/zenbones.nvim"
     }
   }
 }
