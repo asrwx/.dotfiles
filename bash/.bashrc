@@ -5,6 +5,16 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
+supercd() {
+    dir=$(fzf --walker=dir,hidden --walker-root="$HOME" --style=full --height=20 --layout=reverse)
+    echo $dir
+}
+
+projectcd() {
+    dir=$(fzf --walker=dir,hidden --walker-root="$PWD" --style=full --height=20 --layout=reverse)
+    echo $dir
+}
+
 alias cls='colorls'
 alias ls='ls --color=auto'
 alias init-vksdk='source ~/scripts/init-vksdk.sh'
@@ -15,8 +25,8 @@ alias cl='clear'
 alias cpp='~/scripts/./cpp.bash'
 alias bin='~/scripts/./bin.bash'
 alias gdc='git add . && git commit -m "." && git push'
-alias pd='~/scripts/./pd.bash'
-alias scd='cd $($HOME/scripts/supercd)'
+alias pd='cd $(projectcd)'
+alias scd='cd $(supercd)'
 alias e='nvim $(fzf --walker=file,hidden --walker-root=$PWD --style=full --layout=reverse)'
 
 # PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '

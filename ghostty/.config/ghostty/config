@@ -1,30 +1,27 @@
-# font-family = JetBrains Mono Nerd Font
-font-family = BlexMono Nerd Font
-font-size = 13
+font-family = JetBrains Mono Nerd Font
+# font-family = BlexMono Nerd Font
+font-size = 15
+font-thicken = true
 font-style = Regular
-font-style-italic = true
 font-style-bold-italic = true
-window-padding-x = 0
-window-padding-y = 0
+font-style-italic = "Italic"
+window-padding-balance = true
 theme = Catppuccin Mocha
-# background-opacity = 0.88
+background-opacity = 0.85
 background-blur = true
-background = #151520
-# cursor-color = #ffffff
+background = #101020
+cursor-color = #ffffff
 cursor-text = #000000
 cursor-style = block
 cursor-style-blink = false
-# custom-shader = boo-cursor.glsl
+custom-shader = cursor-effect.glsl
+custom-shader-animation = always
 shell-integration-features = no-cursor   
 keybind = ctrl+backspace=text:\x17
-keybind = ctrl+|=new_split:right
-keybind = ctrl+z=close_surface
 async-backend = epoll
 
 # font-family-italic = "VictorMono Nerd Font"
-font-style-italic = "Italic"
 # font-feature = -calt
-# font-thicken = true
 # adjust-cell-height = 20%
 # resize-overlay-duration = 4s 200ms
 # font-family = MesloLGS Nerd Font Mono

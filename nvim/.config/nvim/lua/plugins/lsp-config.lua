@@ -10,8 +10,8 @@ local diagnostic_signs = {
 }
 
 vim.diagnostic.config({
-    virtual_text = { prefix = "●", spacing = 4 },
-    -- virtual_text = true,
+    -- virtual_text = { prefix = "●", spacing = 4 },
+    virtual_text = false,
     -- signs = false,
     signs = {
         text = {

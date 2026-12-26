@@ -9,16 +9,17 @@ map("n", "k", function()
 	return vim.v.count == 0 and "gk" or "k"
 end, { expr = true, silent = true, desc = "Up (wrap-aware)" })
 
-map("n", "<leader>c", ":nohlsearch<CR>", { desc = "Clear search highlights" })
-map("n", "<leader>le", ":lsp enable<CR>", { desc = "Enable LSP support" })
-map("n", "<leader>ld", ":lsp disable<CR>", { desc = "Disable LSP support" })
-map("n", "<leader>lp", ":LivePreview start<CR>", { desc = "Start live preview" })
+map("n", "<leader>cs", "<cmd>nohlsearch<CR>", { desc = "Clear search highlights" })
+map("n", "<leader>le", "<cmd>lsp enable<CR>", { desc = "Enable LSP support" })
+map("n", "<leader>ld", "<cmd>lsp disable<CR>", { desc = "Disable LSP support" })
+map("n", "<leader>lp", "<cmd>LivePreview start<CR>", { desc = "Start live preview" })
+map("n", "<leader>w", "<cmd>wall<CR>", { desc = "Save all buffers" })
 map("i", "<C-BS>", "<C-w>", { desc = "Delete word" })
 
-map("n", "<leader>sl", ":StrudelLaunch<CR>", { desc = "Launch strudel" })
-map("n", "<leader>su", ":StrudelUpdate<CR>", { desc = "Update strudel" })
-map("n", "<leader>ss", ":StrudelStop<CR>", { desc = "Stop strudel" })
-map("n", "<leader>sq", ":StrudelQuit<CR>", { desc = "Quit strudel" })
+map("n", "<leader>sl", "<cmd>StrudelLaunch<CR>", { desc = "Launch strudel" })
+map("n", "<leader>su", "<cmd>StrudelUpdate<CR>", { desc = "Update strudel" })
+map("n", "<leader>ss", "<cmd>StrudelStop<CR>", { desc = "Stop strudel" })
+map("n", "<leader>sq", "<cmd>StrudelQuit<CR>", { desc = "Quit strudel" })
 
 map("n", "n", "nzzzv", { desc = "Next search result (centered)" })
 map("n", "N", "Nzzzv", { desc = "Previous search result (centered)" })
@@ -28,24 +29,24 @@ map("n", "<C-u>", "<C-u>zz", { desc = "Half page up (centered)" })
 map("x", "<leader>p", '"_dP', { desc = "Paste without yanking" })
 map({ "n", "v" }, "<leader>x", '"_d', { desc = "Delete without yanking" })
 
-map("n", "<leader>bn", ":bnext<CR>", { desc = "Next buffer" })
-map("n", "<leader>bp", ":bprevious<CR>", { desc = "Previous buffer" })
+map("n", "<leader>bn", "<cmd>bnext<CR>", { desc = "Next buffer" })
+map("n", "<leader>bp", "<cmd>bprevious<CR>", { desc = "Previous buffer" })
 
-map("n", "<leader>tt", ":!date<CR>", { desc = "Display date and time" })
+map("n", "<leader>tt", "<cmd>!date<CR>", { desc = "Display date and time" })
 
-map("n", "<leader>j", ":Ex<CR>", { desc = "Open netrw" })
+map("n", "<leader>j", "<cmd>Oil<CR>", { desc = "Open netrw" })
 
 map("n", "<C-h>", "<C-w>h", { desc = "Move to left window" })
 map("n", "<C-j>", "<C-w>j", { desc = "Move to bottom window" })
 map("n", "<C-k>", "<C-w>k", { desc = "Move to top window" })
 map("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 
-map("n", "<leader>v", ":Vex<CR>", { desc = "Split window vertically" })
-map("n", "<leader>h", ":Hex<CR>", { desc = "Split window horizontally" })
-map("n", "<C-Up>", ":resize +2<CR>", { desc = "Increase window height" })
-map("n", "<C-Down>", ":resize -2<CR>", { desc = "Decrease window height" })
-map("n", "<C-Left>", ":vertical resize -2<CR>", { desc = "Decrease window width" })
-map("n", "<C-Right>", ":vertical resize +2<CR>", { desc = "Increase window width" })
+map("n", "<leader>v", "<cmd>Vex<CR>", { desc = "Split window vertically" })
+map("n", "<leader>h", "<cmd>Hex<CR>", { desc = "Split window horizontally" })
+map("n", "<C-Up>", "<cmd>resize +2<CR>", { desc = "Increase window height" })
+map("n", "<C-Down>", "<cmd>resize -2<CR>", { desc = "Decrease window height" })
+map("n", "<C-Left>", "<cmd>vertical resize -2<CR>", { desc = "Decrease window width" })
+map("n", "<C-Right>", "<cmd>vertical resize +2<CR>", { desc = "Increase window width" })
 
 map("n", "<leader>,", "<Cmd>BufferPrevious<CR>", keymap_opts)
 map("n", "<leader>.", "<Cmd>BufferNext<CR>", keymap_opts)
@@ -66,21 +67,19 @@ map("n", "<leader>0", "<Cmd>Bufferlast<CR>", keymap_opts)
 map("n", "<leader>k", "<Cmd>BufferClose<CR>", keymap_opts)
 
 -- Hyprland
-map("n", "<A-u>", ":m .+1<CR>==", { desc = "Move line down" })
-map("n", "<A-i>", ":m .-2<CR>==", { desc = "Move line up" })
-map("v", "<A-u>", ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
-map("v", "<A-i>", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
+map("n", "<A-u>", "<cmd>m .+1<CR>==", { desc = "Move line down" })
+map("n", "<A-i>", "<cmd>m .-2<CR>==", { desc = "Move line up" })
+map("v", "<A-u>", "<cmd>m '>+1<CR>gv=gv", { desc = "Move selection down" })
+map("v", "<A-i>", "<cmd>m '<-2<CR>gv=gv", { desc = "Move selection up" })
 
 -- Niri 
-map("n", "<C-j>", ":m .+1<CR>==", { desc = "Move line down" })
-map("n", "<C-k>", ":m .-2<CR>==", { desc = "Move line up" })
-map("v", "<C-j>", ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
-map("v", "<C-k>", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
+map("n", "<C-j>", "<cmd>m .+1<CR>==", { desc = "Move line down" })
+map("n", "<C-k>", "<cmd>m .-2<CR>==", { desc = "Move line up" })
+map("v", "<C-j>", "<cmd>m '>+1<CR>gv=gv", { desc = "Move selection down" })
+map("v", "<C-k>", "<cmd>m '<-2<CR>gv=gv", { desc = "Move selection up" })
 
 map("v", "<", "<gv", { desc = "Indent left and reselect" })
 map("v", ">", ">gv", { desc = "Indent right and reselect" })
-
-map("n", "J", "mzJ`z", { desc = "Join lines and keep cursor position" })
 
 map("n", "<leader>pa", function() -- show file path
 	local path = vim.fn.expand("%:p")

@@ -11,7 +11,7 @@ require("gitsigns").setup({
 		changedelete = { text = "\u{25cf}" }, -- ●
 		untracked = { text = "\u{25cb}" }, -- ○
 	},
-	signcolumn = true,
+	signcolumn = false,
 	current_line_blame = false,
   numhl = false,
 })

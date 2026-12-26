@@ -1,11 +1,15 @@
 vim.opt.termguicolors = true
+vim.opt.laststatus = 0
+vim.opt.cmdheight = 1 -- single line command line
+vim.opt.showmode = true -- do not show the mode, instead have it in statusline
+vim.opt.shortmess:remove('F') -- show file name when switching buffers
 vim.g.mapleader = " " -- space for leader
 vim.g.maplocalleader = " " -- space for localleader
-vim.opt.number = true -- line number
+vim.opt.number = false -- line number
 vim.opt.relativenumber = true -- relative line numbers
-vim.opt.cursorline = true -- highlight current line
+vim.opt.cursorline = false -- highlight current line
 vim.opt.wrap = false -- do not wrap lines by default
-vim.opt.scrolloff = 10 -- keep 20 lines above/below cursor
+vim.opt.scrolloff = 10 -- keep 10 lines above/below cursor
 vim.opt.sidescrolloff = 10 -- keep 10 lines to left/right of cursor
 vim.opt.tabstop = 2 -- tabwidth
 vim.opt.shiftwidth = 4 -- indent width
@@ -33,9 +37,7 @@ vim.api.nvim_create_autocmd("FileType", {
     end,
 })
 vim.opt.showmatch = true -- highlights matching brackets
-vim.opt.cmdheight = 1 -- single line command line
 vim.opt.completeopt = "menuone,noinsert,noselect" -- completion options
-vim.opt.showmode = false -- do not show the mode, instead have it in statusline
 vim.opt.pumheight = 10 -- popup menu height
 vim.opt.pumblend = 10 -- popup menu transparency
 vim.opt.winblend = 0 -- floating window transparency
@@ -69,17 +71,13 @@ vim.opt.iskeyword:append("-") -- include - in words
 vim.opt.path:append("**") -- include subdirs in search
 vim.opt.selection = "inclusive" -- include last char in selection
 vim.opt.mouse = "a" -- enable mouse support
+vim.opt.mousescroll = 'ver:1,hor:1'
+vim.opt.smoothscroll = true
 vim.opt.clipboard:append("unnamedplus") -- use system clipboard
 vim.opt.modifiable = true -- allow buffer modifications
 vim.opt.encoding = "utf-8" -- set encoding
 
 vim.opt.guicursor = "n-v-c:block,i-ci-ve:block,r-cr:hor20,o:hor50"
--- a:blinkwait700-blinkoff400-blinkon250-Cursor/lCursor,sm:block-blinkwait175-blinkoff150-blinkon175" -- cursor blinking and settings
-
--- Folding: requires treesitter available at runtime; safe fallback if not
--- vim.opt.foldmethod = "expr" -- use expression for folding
--- vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()" -- use treesitter for folding
--- vim.opt.foldlevel = 99 -- start with all folds open
 vim.opt.foldenable = false
 
 vim.opt.splitbelow = true -- horizontal splits go below

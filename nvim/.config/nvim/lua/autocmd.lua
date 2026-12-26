@@ -123,3 +123,16 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 --         end
 --     end,
 -- })
+
+-- when hitting o/O while on a comment line, don't continue the comment
+vim.api.nvim_create_autocmd('FileType', {
+    callback = function()
+        vim.opt_local.formatoptions:remove('o')
+    end,
+})
+
+vim.api.nvim_create_autocmd("ShellCmdPost", {
+  callback = function()
+    vim.cmd("redrawstatus")
+  end,
+})
