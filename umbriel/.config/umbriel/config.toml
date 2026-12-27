@@ -26,8 +26,8 @@ corner_radius = 10
 [appearance.blur]
 radius = 8
 
-# [appearance.shadow]
-# enabled = false
+[appearance.shadow]
+enabled = false
 
 # [colors.border]
 # focused = "#FFFFFFFF"
@@ -39,6 +39,7 @@ mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
 extent_presets = [0.333, 0.5, 0.667]
 # gap = 60
 gap = 30
+# gap = 0
 
 [layout.stacking]
 # drop_zones = false # Disable edge and corner drop zones when dragging in the stacking layout.

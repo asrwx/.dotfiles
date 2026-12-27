@@ -1,5 +1,5 @@
 vim.opt.termguicolors = true
-vim.opt.laststatus = 0
+-- vim.opt.laststatus = 0
 vim.opt.cmdheight = 1 -- single line command line
 vim.opt.showmode = true -- do not show the mode, instead have it in statusline
 vim.opt.shortmess:remove('F') -- show file name when switching buffers
@@ -21,7 +21,7 @@ vim.opt.ignorecase = true -- case insensitive search
 vim.opt.smartcase = true -- case sensitive if uppercase in string
 vim.opt.hlsearch = true -- highlight search matches
 vim.opt.incsearch = true -- show matches as you type
-vim.opt.signcolumn = "yes" -- always show a sign column
+vim.opt.signcolumn = "no" -- always show a sign column
 -- vim.opt.colorcolumn = "100" -- show a column at 100 position chars
 -- vim.api.nvim_create_autocmd("ColorScheme", {
 --     pattern = "*",
