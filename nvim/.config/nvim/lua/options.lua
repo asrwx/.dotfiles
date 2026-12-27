@@ -37,7 +37,7 @@ vim.api.nvim_create_autocmd("FileType", {
     end,
 })
 vim.opt.showmatch = true -- highlights matching brackets
-vim.opt.completeopt = "menuone,noinsert,noselect" -- completion options
+vim.opt.completeopt = "popup,menuone,noinsert,noselect" -- completion options
 vim.opt.pumheight = 10 -- popup menu height
 vim.opt.pumblend = 10 -- popup menu transparency
 vim.opt.winblend = 0 -- floating window transparency

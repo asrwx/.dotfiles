@@ -26,6 +26,9 @@ corner_radius = 10
 [appearance.blur]
 radius = 8
 
+# [appearance.shadow]
+# enabled = false
+
 # [colors.border]
 # focused = "#FFFFFFFF"
 # unfocused = "#373a41FF"
@@ -63,10 +66,9 @@ button_background = true
 [overview]
 zoom = 0.5
 workspace_wallpaper = true
-background_blur = false
+background_blur = true
 close_buttons = false
-shortcuts = true
-
+shortcuts = false
 
 # [input]
 [input.keyboard]
