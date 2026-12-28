@@ -29,7 +29,7 @@ alias pd='cd $(projectcd)'
 alias scd='cd $(supercd)'
 alias e='nvim $(fzf --walker=file,hidden --walker-root=$PWD --style=full --layout=reverse)'
 
-# PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '
+PS1='\[\e[01m\]\[\e[33m\]\u@\h\[\e[0m\]: \[\e[01m\]\[\e[35m\]\W\[\e[0m\] \[\e[0m\]$ '
 # PS1='󰣇 \[\e[34m\]\w\[\e[0m\] \[\e[0m\]$ '
 
 export PATH="$PATH:~/.cargo/bin"
@@ -52,4 +52,4 @@ shopt -s histappend
 # fi
 
 source /usr/share/nvm/init-nvm.sh
-eval "$(starship init bash)"
+# eval "$(starship init bash)"

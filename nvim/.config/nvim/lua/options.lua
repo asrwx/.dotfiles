@@ -1,5 +1,5 @@
 vim.opt.termguicolors = true
--- vim.opt.laststatus = 0
+vim.opt.laststatus = 0
 vim.opt.cmdheight = 1 -- single line command line
 vim.opt.showmode = true -- do not show the mode, instead have it in statusline
 vim.opt.shortmess:remove('F') -- show file name when switching buffers

@@ -20,8 +20,8 @@ vrr = "fullscreen"
 
 [appearance]
 prefer_no_csd = true
-border_width = 0
-corner_radius = 10
+border_width = 2
+corner_radius = 0
 
 [appearance.blur]
 radius = 8
@@ -66,7 +66,7 @@ button_background = true
 
 [overview]
 zoom = 0.5
-workspace_wallpaper = true
+workspace_wallpaper = false
 background_blur = true
 close_buttons = false
 shortcuts = false
