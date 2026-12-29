@@ -5,8 +5,8 @@
       "src": "https://github.com/Mofiqul/adwaita.nvim"
     },
     "alabaster.nvim": {
-      "rev": "a5ecac9f52af86224fccbb6a3ff939666caabacd",
-      "src": "https://github.com/mcncl/alabaster.nvim"
+      "rev": "b902c73fabefc13583bfc0c18b28950ea8f6244f",
+      "src": "https://github.com/dchinmay2/alabaster.nvim"
     },
     "blink.cmp": {
       "rev": "78336bc89ee5365633bcf754d93df01678b5c08f",
