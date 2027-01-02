@@ -2,3 +2,4 @@
 -- require("themes.catppuccin")
 require("themes.adwaita")
 require("themes.alabaster")
+require("themes.rosepine")
